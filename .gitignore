@@ -1,0 +1,41 @@
+# ── .gitignore gốc repo — lưới an toàn chung cho mọi project con ──
+# (các project con vẫn có .gitignore riêng; file này chặn thêm một lớp)
+
+# ── Node / frontend (Vue, Vite) ──
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# LƯU Ý: package-lock.json KHÔNG ignore — lockfile cần commit
+# để máy khác cài đúng version dependency.
+
+# ── .NET ──
+bin/
+obj/
+publish/
+*.user
+*.suo
+TestResults/
+artifacts/
+.vs/
+
+# ── Môi trường / bí mật ──
+.env
+.env.*
+!.env.example
+appsettings.*.Local.json
+*.pfx
+
+# ── Editor / OS ──
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ── Log ──
+logs/
+*.log

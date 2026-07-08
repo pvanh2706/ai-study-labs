@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/*
+  Tailwind CSS v4: chỉ cần dòng @import phía trên, không cần tailwind.config.js.
+  Khi cần tùy chỉnh theme (màu, font, breakpoint...) sẽ dùng @theme tại đây — học ở Bài 03+.
+  Quy tắc: KHÔNG viết CSS riêng ở file này khi chưa thật sự cần (xem notes/ui-patterns.md).
+*/
